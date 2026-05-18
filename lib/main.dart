@@ -11,6 +11,6 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(title: 'RTSP Stream', home: HomeScreen());
+    return MaterialApp(debugShowCheckedModeBanner: false , title: 'RTSP Stream', home: HomeScreen());
   }
 }

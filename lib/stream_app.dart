@@ -36,7 +36,7 @@ class _RTSPPlayerScreenState extends State<RTSPPlayerScreen> {
       backgroundColor: Colors.black,
       appBar: AppBar(
         backgroundColor: Colors.black,
-        title: const Text('RTSP Stream Viewer'),
+        title: const Text('Lecteur vidéo RTSP', style: TextStyle(color: Colors.white)),
       ),
       body: Center(
         child: VlcPlayer(
